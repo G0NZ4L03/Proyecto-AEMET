@@ -1,0 +1,12 @@
+# Ignorar dependencias pesadas
+node_modules/
+Cliente/react/node_modules/
+Servidor/node_modules/
+
+# Ignorar archivos secretos y variables de entorno
+.env
+.env.*
+
+# Ignorar builds
+dist/
+build/
